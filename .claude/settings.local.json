@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir C:Userscz 3Desktopclaudehumanoid-book /s /b)",
+      "Bash(findstr spec)"
+    ]
+  }
+}
